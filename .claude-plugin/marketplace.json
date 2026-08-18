@@ -1,0 +1,29 @@
+{
+  "name": "brada",
+  "owner": {
+    "name": "Brada Doçaria Brasileira",
+    "email": "adm@docariabrada.com"
+  },
+  "metadata": {
+    "description": "Marketplace interno da Brada — plugins Claude Code usados em todos os projetos.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "description": "Skills gerais de engenharia e produtividade (fork de obra/superpowers).",
+      "source": {
+        "type": "github",
+        "repo": "bradabr/superpowers"
+      }
+    },
+    {
+      "name": "karpathy-skills",
+      "description": "Skills baseadas nas diretrizes do Andrej Karpathy.",
+      "source": {
+        "type": "github",
+        "repo": "bradabr/andrej-karpathy-skills"
+      }
+    }
+  ]
+}
